@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: morpheus
+  title: morpheus
+  annotations:
+    github.com/project-slug: rhdh-skillz/morpheus
+    backstage.io/kubernetes-id: morpheus
+    argocd/app-name: morpheus-rhdh
+  tags:
+    - quarkus
+    - java
+    - maven
+spec:
+  type: service
+  owner: superusers
+  lifecycle: experimental
